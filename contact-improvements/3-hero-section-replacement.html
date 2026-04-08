@@ -1,0 +1,180 @@
+<!--
+  =========================================================
+  STEP 3: REPLACE THE LEFT-COLUMN HERO TEXT
+  =========================================================
+  In Elementor, find the heading "Let's Start the Conversation"
+  and the paragraph below it. Replace both widgets with a
+  single HTML widget containing this code, OR just update
+  the text in each widget individually.
+
+  Changes:
+  - More specific headline (outcome-focused, not generic)
+  - Value proposition bullets instead of a long paragraph
+  - Social proof numbers to build credibility immediately
+  - Direct call alternatives for people who won't fill a form
+  =========================================================
+-->
+
+<style>
+/* Hero text enhancements */
+.masin-hero-label {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #73AC33;
+  margin-bottom: 14px;
+}
+
+.masin-hero-heading {
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.2;
+  margin: 0 0 16px 0;
+}
+
+.masin-hero-subtext {
+  font-size: 16px;
+  color: rgba(255,255,255,0.85);
+  line-height: 1.65;
+  margin-bottom: 28px;
+  max-width: 440px;
+}
+
+/* Value prop bullets */
+.masin-value-props {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 32px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.masin-value-props li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  color: rgba(255,255,255,0.92);
+}
+.masin-value-props li::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  background: #73AC33;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* Social proof strip */
+.masin-social-proof {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 20px 0;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  margin-bottom: 28px;
+}
+.masin-stat {
+  display: flex;
+  flex-direction: column;
+}
+.masin-stat-number {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1;
+}
+.masin-stat-label {
+  font-size: 12px;
+  color: rgba(255,255,255,0.65);
+  margin-top: 3px;
+}
+
+/* Direct contact alternatives */
+.masin-alt-contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.masin-alt-contact-label {
+  font-size: 12px;
+  color: rgba(255,255,255,0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 4px;
+}
+.masin-alt-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255,255,255,0.9);
+  font-size: 14px;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.masin-alt-contact-link:hover { color: #73AC33; }
+.masin-alt-contact-link svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+</style>
+
+<!-- Override label for context -->
+<span class="masin-hero-label">Expert Consultation</span>
+
+<h2 class="masin-hero-heading">
+  Facing a Construction Dispute?<br>
+  Let's Resolve It.
+</h2>
+
+<p class="masin-hero-subtext">
+  Share your situation and a senior Masin expert will respond within 24 hours —
+  no obligation, complete confidentiality.
+</p>
+
+<!-- Value propositions — scannable bullets -->
+<ul class="masin-value-props">
+  <li>Claims, contracts &amp; arbitration support across all jurisdictions</li>
+  <li>Global team with boots on the ground in 10+ countries</li>
+  <li>Expert witness services accepted by ICC, DIAC, LCIA &amp; more</li>
+  <li>Commercially driven advice — not just legal theory</li>
+</ul>
+
+<!-- Social proof numbers -->
+<div class="masin-social-proof">
+  <div class="masin-stat">
+    <span class="masin-stat-number">25+</span>
+    <span class="masin-stat-label">Years active</span>
+  </div>
+  <div class="masin-stat">
+    <span class="masin-stat-number">500+</span>
+    <span class="masin-stat-label">Disputes handled</span>
+  </div>
+  <div class="masin-stat">
+    <span class="masin-stat-number">10+</span>
+    <span class="masin-stat-label">Global offices</span>
+  </div>
+</div>
+
+<!-- Alternative contact options for people who won't fill a form -->
+<div class="masin-alt-contacts">
+  <span class="masin-alt-contact-label">Prefer to call or message directly?</span>
+  <a class="masin-alt-contact-link" href="tel:+911244186157">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.44 11.44 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.02l-2.2 2.19z"/>
+    </svg>
+    +91 124 4186 157 (India HQ)
+  </a>
+  <a class="masin-alt-contact-link" href="https://wa.me/919205562062?text=Hi%2C%20I%20need%20expert%20help%20with%20a%20construction%20dispute." target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.534 5.86L.06 23.4a.5.5 0 00.6.6l5.595-1.462A11.938 11.938 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.797 9.797 0 01-4.99-1.365l-.358-.213-3.716.973.99-3.623-.234-.373A9.81 9.81 0 012.182 12C2.182 6.561 6.56 2.182 12 2.182c5.438 0 9.818 4.379 9.818 9.818 0 5.438-4.38 9.818-9.818 9.818z"/>
+    </svg>
+    WhatsApp us
+  </a>
+</div>

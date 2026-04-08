@@ -1,0 +1,38 @@
+<!--
+  =========================================================
+  STEP 1: ADD TO WORDPRESS <HEAD> SECTION
+  =========================================================
+  Where to add this:
+  - WordPress Admin > Appearance > Customize > Additional CSS/JS
+  - OR use a plugin like "Code Snippets" or "Insert Headers and Footers"
+  - OR paste into your theme's functions.php or child theme header.php
+
+  PURPOSE: Makes the HubSpot form load as early as possible
+  by preconnecting to HubSpot servers and preloading the
+  form script BEFORE the page content renders.
+  =========================================================
+-->
+
+<!-- HubSpot DNS Prefetch + Preconnect (add near top of <head>) -->
+<link rel="preconnect" href="https://js-eu1.hsforms.net" crossorigin>
+<link rel="preconnect" href="https://forms.hsforms.com" crossorigin>
+<link rel="preconnect" href="https://js.hs-analytics.net" crossorigin>
+<link rel="preconnect" href="https://track.hubspot.com" crossorigin>
+<link rel="dns-prefetch" href="//js-eu1.hsforms.net">
+<link rel="dns-prefetch" href="//forms.hsforms.com">
+
+<!-- Preload the HubSpot embed script so it downloads immediately -->
+<link rel="preload" href="https://js-eu1.hsforms.net/forms/embed/144603814.js" as="script">
+
+<!-- Load HubSpot form script in <head> with defer so it starts
+     downloading immediately during HTML parse, not later in the body -->
+<script src="https://js-eu1.hsforms.net/forms/embed/144603814.js" defer></script>
+
+<!--
+  REMOVE the following line from your Elementor HTML widget
+  (the one currently in the body/content area):
+
+    <script src="https://js-eu1.hsforms.net/forms/embed/144603814.js" defer></script>
+
+  Keep only the <div class="hs-form-frame"> in the widget.
+-->

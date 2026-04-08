@@ -1,0 +1,114 @@
+/*
+  =========================================================
+  STEP 5: HUBSPOT FORM STYLE OVERRIDES
+  =========================================================
+  Paste into:
+  WordPress Admin > Appearance > Customize > Additional CSS
+  OR your child theme's style.css
+
+  Purpose: Make the embedded HubSpot form match your site
+  branding and feel more trustworthy / less generic.
+  =========================================================
+*/
+
+/* --- HubSpot hs-form-frame container sizing --- */
+.hs-form-frame {
+  min-height: 340px;  /* prevents layout jump while form loads */
+}
+
+/* --- HubSpot form rendered inside hs-form-frame iframe --- */
+/* These styles work if HubSpot renders inline (not in an iframe).
+   For iframe-based forms, use the HubSpot form style editor instead. */
+
+/* Input fields */
+.hs-form .hs-input,
+.hs-form input[type="text"],
+.hs-form input[type="email"],
+.hs-form input[type="tel"],
+.hs-form select,
+.hs-form textarea {
+  border: 1.5px solid #E6E7E0 !important;
+  border-radius: 7px !important;
+  padding: 12px 14px !important;
+  font-size: 15px !important;
+  font-family: "Source Sans Pro", sans-serif !important;
+  color: #000 !important;
+  background: #fff !important;
+  width: 100% !important;
+  transition: border-color 0.2s !important;
+}
+
+.hs-form .hs-input:focus,
+.hs-form input[type="text"]:focus,
+.hs-form input[type="email"]:focus,
+.hs-form input[type="tel"]:focus,
+.hs-form select:focus,
+.hs-form textarea:focus {
+  border-color: #226304 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 3px rgba(34, 99, 4, 0.1) !important;
+}
+
+/* Labels */
+.hs-form .hs-field-desc,
+.hs-form label {
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  color: #000 !important;
+  margin-bottom: 5px !important;
+  font-family: "Source Sans Pro", sans-serif !important;
+}
+
+/* Submit button */
+.hs-form .hs-button,
+.hs-form input[type="submit"],
+.hs-form .actions input {
+  background-color: #226304 !important;
+  color: #fff !important;
+  border: none !important;
+  border-radius: 7px !important;
+  padding: 14px 36px !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  font-family: "Source Sans Pro", sans-serif !important;
+  cursor: pointer !important;
+  width: 100% !important;
+  transition: background 0.2s !important;
+  letter-spacing: 0.02em !important;
+}
+
+.hs-form .hs-button:hover,
+.hs-form input[type="submit"]:hover {
+  background-color: #73AC33 !important;
+}
+
+/* Error messages */
+.hs-form .hs-error-msgs label,
+.hs-form .hs-error-msg {
+  color: #c0392b !important;
+  font-size: 12px !important;
+}
+
+/* Success message */
+.hs-form .submitted-message,
+.hs-form .hs-richtext p {
+  font-size: 16px !important;
+  color: #226304 !important;
+  font-weight: 600 !important;
+}
+
+/* Reduce spacing between form fields */
+.hs-form .hs-form-field {
+  margin-bottom: 14px !important;
+}
+
+/* GDPR / consent checkbox styling */
+.hs-form .legal-consent-container .hs-richtext {
+  font-size: 12px !important;
+  color: #6E7A84 !important;
+}
+
+/* Remove HubSpot branding if on a paid plan */
+.hs-form .hs-form-boilerplate {
+  display: none !important;
+}
